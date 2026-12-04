@@ -191,6 +191,7 @@
 | [0013-roman-to-integer](https://github.com/Atharv1118/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Atharv1118/LeetCode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Atharv1118/LeetCode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Atharv1118/LeetCode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atharv1118/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/Atharv1118/LeetCode/tree/master/0973-k-closest-points-to-origin) |
@@ -320,6 +321,7 @@
 | [0143-reorder-list](https://github.com/Atharv1118/LeetCode/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/Atharv1118/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Atharv1118/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Atharv1118/LeetCode/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -374,6 +376,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Atharv1118/LeetCode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Atharv1118/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Atharv1118/LeetCode/tree/master/0287-find-the-duplicate-number) |
