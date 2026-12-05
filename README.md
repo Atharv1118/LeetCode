@@ -384,6 +384,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Atharv1118/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/Atharv1118/LeetCode/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/Atharv1118/LeetCode/tree/master/0832-flipping-an-image) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Atharv1118/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Queue
 |  |
 | ------- |
