@@ -191,6 +191,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Atharv1118/LeetCode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Atharv1118/LeetCode/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/Atharv1118/LeetCode/tree/master/0029-divide-two-integers) |
 | [0069-sqrtx](https://github.com/Atharv1118/LeetCode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Atharv1118/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
@@ -378,6 +379,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/Atharv1118/LeetCode/tree/master/0029-divide-two-integers) |
 | [0137-single-number-ii](https://github.com/Atharv1118/LeetCode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Atharv1118/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
