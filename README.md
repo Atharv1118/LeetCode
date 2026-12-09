@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/Atharv1118/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/Atharv1118/LeetCode/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Atharv1118/LeetCode/tree/master/0049-group-anagrams) |
+| [0078-subsets](https://github.com/Atharv1118/LeetCode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Atharv1118/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0137-single-number-ii](https://github.com/Atharv1118/LeetCode/tree/master/0137-single-number-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Atharv1118/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -380,6 +381,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Atharv1118/LeetCode/tree/master/0029-divide-two-integers) |
+| [0078-subsets](https://github.com/Atharv1118/LeetCode/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/Atharv1118/LeetCode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Atharv1118/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
@@ -414,4 +416,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Atharv1118/LeetCode/tree/master/0069-sqrtx) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Atharv1118/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
