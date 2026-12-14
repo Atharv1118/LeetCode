@@ -199,6 +199,7 @@
 | [0268-missing-number](https://github.com/Atharv1118/LeetCode/tree/master/0268-missing-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atharv1118/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/Atharv1118/LeetCode/tree/master/0973-k-closest-points-to-origin) |
+| [1486-xor-operation-in-an-array](https://github.com/Atharv1118/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/Atharv1118/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Atharv1118/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Trie
@@ -392,6 +393,7 @@
 | [0461-hamming-distance](https://github.com/Atharv1118/LeetCode/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Atharv1118/LeetCode/tree/master/0476-number-complement) |
 | [0832-flipping-an-image](https://github.com/Atharv1118/LeetCode/tree/master/0832-flipping-an-image) |
+| [1486-xor-operation-in-an-array](https://github.com/Atharv1118/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Atharv1118/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Queue
 |  |
