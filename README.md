@@ -392,6 +392,7 @@
 | [0389-find-the-difference](https://github.com/Atharv1118/LeetCode/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Atharv1118/LeetCode/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Atharv1118/LeetCode/tree/master/0476-number-complement) |
+| [0693-binary-number-with-alternating-bits](https://github.com/Atharv1118/LeetCode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0832-flipping-an-image](https://github.com/Atharv1118/LeetCode/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/Atharv1118/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Atharv1118/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
