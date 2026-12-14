@@ -197,6 +197,7 @@
 | [0202-happy-number](https://github.com/Atharv1118/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Atharv1118/LeetCode/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Atharv1118/LeetCode/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atharv1118/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/Atharv1118/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1486-xor-operation-in-an-array](https://github.com/Atharv1118/LeetCode/tree/master/1486-xor-operation-in-an-array) |
@@ -328,6 +329,7 @@
 | [0206-reverse-linked-list](https://github.com/Atharv1118/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Atharv1118/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Atharv1118/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0342-power-of-four](https://github.com/Atharv1118/LeetCode/tree/master/0342-power-of-four) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -389,6 +391,7 @@
 | [0260-single-number-iii](https://github.com/Atharv1118/LeetCode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Atharv1118/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Atharv1118/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0342-power-of-four](https://github.com/Atharv1118/LeetCode/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Atharv1118/LeetCode/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Atharv1118/LeetCode/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Atharv1118/LeetCode/tree/master/0476-number-complement) |
