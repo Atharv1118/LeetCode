@@ -26,6 +26,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Atharv1118/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Atharv1118/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/Atharv1118/LeetCode/tree/master/0611-valid-triangle-number) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/Atharv1118/LeetCode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/Atharv1118/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/Atharv1118/LeetCode/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/Atharv1118/LeetCode/tree/master/0832-flipping-an-image) |
