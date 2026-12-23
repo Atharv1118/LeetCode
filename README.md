@@ -133,6 +133,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Atharv1118/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Atharv1118/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Atharv1118/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Atharv1118/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Atharv1118/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Atharv1118/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Stack
@@ -231,6 +232,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Atharv1118/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0692-top-k-frequent-words](https://github.com/Atharv1118/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Atharv1118/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Atharv1118/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -288,6 +290,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Atharv1118/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Atharv1118/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Atharv1118/LeetCode/tree/master/0692-top-k-frequent-words) |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Atharv1118/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Manacher
 |  |
 | ------- |
@@ -429,4 +432,8 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Atharv1118/LeetCode/tree/master/0078-subsets) |
+## Sliding Window
+|  |
+| ------- |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Atharv1118/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 <!---LeetCode Topics End-->
